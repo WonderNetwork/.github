@@ -18,3 +18,4 @@ permissions:
 jobs:
   claude:
     uses: "WonderNetwork/.github/.github/workflows/claude.yml@main"
+    secrets: inherit
