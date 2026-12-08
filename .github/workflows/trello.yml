@@ -13,5 +13,5 @@ jobs:
     steps:
       - uses: mlebkowski/attach-github-pr-to-trello-card-action@1.2.1
         with:
-          trello-api-key: ${{ vars.TRELLO_API_KEY }}
+          trello-api-key: ${{ secrets.TRELLO_API_KEY || vars.TRELLO_API_KEY }}
           trello-token: ${{ secrets.TRELLO_TOKEN }}
